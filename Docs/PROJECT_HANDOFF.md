@@ -126,3 +126,10 @@ Knowledge base index and current-state summary: `D:\MyObsidian\NoteBookmark\TheL
 ## 2026-11-15 — Raised attic baseline and direct B5 options
 
 Current follow-up: `Docs/2026-11-15_Attic_EndCard_Release.md`. Attic physical floor/landing Y is now 3.295 (+0.57), with a matching raised window trigger. Identical-camera measurement places visible boots at 84.985% of viewport height from the top. B5 retains its image/caption/pose when options appear, and both EndCard options reset the session and return to Start Menu. Start Menu Quit is unchanged. Editor regression, full route, natural/skip/advance B5 and mouse/keyboard options passed. Windows/Web export and Pages delivery are tracked separately in that report.
+
+
+## 2026-12-07 — Xiaomi 10S Web startup trial
+
+Use the [Gzip control](https://psamead.github.io/TheLanternKeeper2D/) and [Brotli trial](https://psamead.github.io/TheLanternKeeper2D/brotli-test/) for the phone comparison. Both reached the menu and opened the Prologue after clicking Play in clean desktop Chrome profiles. The first post-deployment Gzip attempt timed out after 240 seconds with an SSL transfer error for Web.data.unityweb. The successful Gzip time comes from a fresh retry. Xiaomi 10S acceptance is pending the owner's cold-start checks. The release builder on codex/web-brotli-test used 8e9274486772ee6aafd95600bfe7ae011863b6a4. The published Gzip root passed before/after SHA256 checks, and its November release is available for rollback.
+
+Data, WASM and core sizes, desktop timings and deployment evidence are in the [shared comparison report](<//haoxi-surfacep/Administrator/Documents/MyFlie/AsArtPortfolioTeaching/Game_York/SharedWorkFolder/DemoBuilds/2026-12-07_Web_Brotli_Xiaomi10S/README.md>). [Deployment run](https://github.com/psamead/TheLanternKeeper2D/actions/runs/47682408103).

@@ -12,6 +12,10 @@ Windows ZIP on the shared LAN: `\\haoxi-surfacep\Administrator\Documents\MyFlie\
 
 Controls: A/D or arrows to run, Shift to walk, Space/W/Up to jump, T to pick up the lantern, E to raise it and switch worlds after exploration, Esc to skip a story or return to the menu. Both EndCard options return to the Start Menu. Start Menu Quit keeps its platform behavior.
 
+## Xiaomi 10S Web startup trial
+
+Desktop Chrome reached the menu and Prologue on both versions. The Brotli export uses 11.90% fewer core file bytes. Xiaomi 10S testing is pending. [Open the Brotli trial](https://psamead.github.io/TheLanternKeeper2D/brotli-test/) · [Comparison record](Docs/PROJECT_HANDOFF.md#2026-12-07--xiaomi-10s-web-startup-trial)
+
 ## Build
 
 Use Unity **6000.3.24f1** with Windows x64 and Web Build Support. `DemoReleaseBuilder` exports non Development builds outside Assets, using only Start Menu, Prologue, Core, Home and EndCard. Harbor is excluded.

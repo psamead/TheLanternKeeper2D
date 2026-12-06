@@ -1,6 +1,8 @@
 # The Lantern Keeper 2D — Agent Handoff
 
-Last reviewed: 2026-11-03
+Release records updated 2026-12-07
+
+For current Web startup status, see the [December comparison](#2026-12-07--xiaomi-10s-web-startup-trial).
 
 ## Project location and state
 
@@ -14,8 +16,8 @@ Last reviewed: 2026-11-03
 ## Read first
 
 1. Root `AGENTS.md` for project constraints and required reading order.
-2. Shared `handoff.md` for project overview and scope.
-3. Shared `DEMO_IMPLEMENTATION_PLAN.md` for accepted demo scope and checklist.
+2. Shared `ForAgent/Design/handoff.md` for project overview and scope.
+3. Shared `ForAgent/Design/DEMO_IMPLEMENTATION_PLAN.md` for accepted demo scope and checklist.
 4. Shared `TechnicalArt/HANDPAINTED_SPEC.md` for art/scale/setup standards.
 5. For menu work, read `Docs/MENU_UNITY_HANDOFF.md` and the shared `TechnicalArt/MENU_UNITY_HANDOFF.md`.
 6. `Docs/2026-11-03_Unity_Init_MainMenu.md` is the original task brief; treat its claims as intended setup, then verify current files and Unity state.
@@ -134,3 +136,13 @@ Game source `6adac6ca9d5532c9f646defca38c94255e55070c` and Pages workflow `1fb2d
 Live Web: https://psamead.github.io/TheLanternKeeper2D/ . Actual HTTPS natural route to B5, both returns, reset, story advance/Skip, attic controls and refresh passed in Chrome. [Deployment run](https://github.com/psamead/TheLanternKeeper2D/actions/runs/43675728069). Browser audio activated; subjective listening and owner approval pending.
 
 Evidence: shared `ForDesignScreenshot/2026-11-15_AtticBaseline_EndCard_Release/after/`. Verified duplicate captures remain locally in ignored `_CodexCaptures/2026-11-15_AtticBaseline_EndCard_Release/` because automatic approval review blocked deletion. Browser/server stopped. Editor 已回到只开 00_StartMenu。
+
+## 2026-12-07 — Xiaomi 10S Web startup trial
+
+The [Gzip control](https://psamead.github.io/TheLanternKeeper2D/) and [Brotli trial](https://psamead.github.io/TheLanternKeeper2D/brotli-test/) both reached the Start Menu and opened the Prologue after clicking Play in fresh desktop Chrome 158.0.8127.108 profiles. One successful sample per version reached the menu in 38.5 s (Gzip retry) and 41.2 s (Brotli). The first Gzip run after deployment timed out at 240 s after SSL transfer errors for `Web.data.unityweb`. Xiaomi 10S testing remains pending.
+
+Brotli with Unity decompression fallback reduced core file size from 127,266,631 to 112,119,584 bytes (11.90%). The published data, WASM and framework decompress to the same bytes as the Gzip control. Root file hashes and the original November release were verified after the comparison deployment.
+
+The Unity 6000.3.24f1 WebGL IL2CPP build completed with 0 errors and 354 warnings. Build commit `8e927448` and packaging commit `8e66a0a` are on [codex/web-brotli-test](https://github.com/psamead/TheLanternKeeper2D/tree/codex/web-brotli-test). [Comparison release](https://github.com/psamead/TheLanternKeeper2D/releases/tag/web-brotli-xiaomi10s-2026-12-07) · [Deployment run](https://github.com/psamead/TheLanternKeeper2D/actions/runs/47682408103).
+
+The workstation archived build and desktop checks in the shared `DemoBuilds/2026-12-07_Web_Brotli_Xiaomi10S/README.md`.
